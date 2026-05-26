@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Intel+One+Mono:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <%- include('partials/header') %>
+    <div id="game_information_box">
+        <h2>Click the button as soon as it turns green!</h2>
+    </div>
+    <div id="start_and_leaderboard_box">
+        <button class="startButton">
+            
+            <p id="result"> Start </p>
+        </button>
+        
+        <%- include('partials/leaderboard') %>
+
+    </div>
+
+    <script src="../js/reaction.js"></script>
+</body>
+</html> 

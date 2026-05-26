@@ -1,0 +1,12 @@
+<div class="leaderboard">
+    <h2>Leaderboard</h2>
+
+    <ol>
+        <% scores.forEach((user) => { %>
+            <li>
+                <span><%= user.username || "N/A" %></span>
+                <span><%= user.best_time %> ms</span>
+            </li>
+        <% }); %>
+    </ol>
+</div>
